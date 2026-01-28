@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sameena | Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h2>Sameena</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Hi, I'm Sameena 👋</h1>
+  <p>Computer Science student passionate about full stack development roles and Software Engineering.</p>
+  <div class="shape shape1"></div>
+  <div class="shape shape2"></div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="about">
+    <img src="me.jpeg" alt="Sameena Photo">
+    <div>
+      <p>Hello! I'm Sameena, a CS student who loves building modern, interactive, and user-friendly websites.</p>
+      <p>🌍 Languages: English, Hindi</p>
+      <p>💻 Role: Software Engineer</p>
+      <p>🎨 Interests: Web Development, Coding, Creativity</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills">
+  <h2>My Skills 💻</h2>
+
+  <div class="skill">
+    <p>HTML</p>
+    <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>CSS</p>
+    <div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>JavaScript</p>
+    <div class="progress"><div class="progress-bar" data-width="75%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>Python</p>
+    <div class="progress"><div class="progress-bar" data-width="80%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>Java</p>
+    <div class="progress"><div class="progress-bar" data-width="70%"></div></div>
+  </div>
+</section>
+
+<section id="certificates">
+  <h2>My Certificates 🏆</h2>
+  <div class="certificates-grid">
+    <div class="certificate-card" onclick="openLightbox(this)">
+      <img src="cert1.jpeg" alt="">
+      <h3>AI-ML Certification</h3>
+    </div>
+    <div class="certificate-card" onclick="openLightbox(this)">
+      <img src="cert2.jpeg" alt="">
+      <h3>AI-Data Analyst Certificate</h3>
+    </div>
+  </div>
+</section>
+
+<section id="resume" class="resume">
+  <h2>My Resume 📄</h2>
+  <a href="resume.pdf" download class="resume-btn">⬇ Download Resume</a>
+</section>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p>Email: <a href="mailto:sameenasamreen17@gmail.com">sameenasamreen17@gmail.com</a></p>
+  <p>Phone: +91 9494975300</p>
+</section>
+
+<footer>
+  © 2026 Sameena | Portfolio Website
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
